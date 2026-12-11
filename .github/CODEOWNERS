@@ -1,12 +1,12 @@
 # See https://help.github.com/articles/about-codeowners/
 
 #### Generic catch-all if no specific rules are applied #####
-* @getoutreach/fnd-cors
+* @getoutreach/fnd-cor
 
-/kubernetes                    @getoutreach/fnd-cors
+/kubernetes                    @getoutreach/fnd-cor
 /kubernetes/app.libsonnet      @getoutreach/fnd-dt
 /kubernetes/oauth2-proxy.libsonnet @getoutreach/fnd-dt
-/kubernetes/argo.libsonnet     @getoutreach/fnd-dt @getoutreach/fnd-cors
+/kubernetes/argo.libsonnet     @getoutreach/fnd-dt @getoutreach/fnd-cor
 /kubernetes/database.libsonnet @getoutreach/fnd-qss
 /tests/database.*              @getoutreach/fnd-qss
 
